@@ -245,4 +245,4 @@ Screenshots are optional. If you add them later, use sample or synthetic medicin
 
 ## Author
 
-**Name:** [Add your name here]
+**Daraqshan Deeba**
