@@ -1,0 +1,68 @@
+[
+  {
+    "pair": ["paracetamol", "paracetamol"],
+    "severity": "high",
+    "description": "Duplicate active ingredient (Paracetamol/Acetaminophen). Taking two products containing paracetamol together increases the risk of accidental overdose and liver harm.",
+    "source": "Curated Safety Dataset (FDA Acetaminophen Labeling)"
+  },
+  {
+    "pair": ["ibuprofen", "aspirin"],
+    "severity": "moderate",
+    "description": "Combining two NSAIDs (Ibuprofen and Aspirin) can increase stomach irritation/bleeding risk, and Ibuprofen may interfere with low-dose Aspirin's heart-protective effect.",
+    "source": "Curated Safety Dataset (FDA NSAID Labeling)"
+  },
+  {
+    "pair": ["ibuprofen", "warfarin"],
+    "severity": "high",
+    "description": "Combining an NSAID (Ibuprofen) with a blood thinner (Warfarin) increases the risk of serious bleeding.",
+    "source": "Curated Safety Dataset (FDA Labeling)"
+  },
+  {
+    "pair": ["aspirin", "warfarin"],
+    "severity": "high",
+    "description": "Using Aspirin alongside Warfarin increases bleeding risk and requires close medical supervision.",
+    "source": "Curated Safety Dataset (FDA Labeling)"
+  },
+  {
+    "pair": ["paracetamol", "warfarin"],
+    "severity": "caution",
+    "description": "Regular or high-dose Paracetamol use may enhance the blood-thinning effect of Warfarin; consult your doctor or pharmacist.",
+    "source": "Curated Safety Dataset (FDA Labeling)"
+  },
+  {
+    "pair": ["omeprazole", "clopidogrel"],
+    "severity": "high",
+    "description": "Omeprazole may reduce the antiplatelet effectiveness of Clopidogrel. Ask your doctor or pharmacist about safer alternatives.",
+    "source": "Curated Safety Dataset (FDA Clopidogrel / Omeprazole Labeling)"
+  },
+  {
+    "pair": ["atorvastatin", "clarithromycin"],
+    "severity": "high",
+    "description": "Clarithromycin can raise Atorvastatin levels in the blood, increasing the risk of muscle side effects.",
+    "source": "Curated Safety Dataset (FDA Statin Labeling)"
+  },
+  {
+    "pair": ["atorvastatin", "azithromycin"],
+    "severity": "caution",
+    "description": "Macrolide antibiotics with statins are occasionally flagged for muscle-symptom monitoring; check with your doctor or pharmacist.",
+    "source": "Curated Safety Dataset"
+  },
+  {
+    "pair": ["amoxicillin", "warfarin"],
+    "severity": "moderate",
+    "description": "Amoxicillin and other antibiotics may alter INR / bleeding risk when taken with Warfarin.",
+    "source": "Curated Safety Dataset (FDA Labeling)"
+  },
+  {
+    "pair": ["metformin", "furosemide"],
+    "severity": "caution",
+    "description": "Furosemide (a diuretic) can alter blood glucose control and Metformin levels; monitor carefully with your doctor.",
+    "source": "Curated Safety Dataset (FDA Labeling)"
+  },
+  {
+    "pair": ["diclofenac", "ibuprofen"],
+    "severity": "high",
+    "description": "Taking two NSAIDs together (Diclofenac and Ibuprofen) increases stomach, kidney, and bleeding risks without added benefit.",
+    "source": "Curated Safety Dataset (FDA NSAID Labeling)"
+  }
+]

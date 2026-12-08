@@ -1,0 +1,118 @@
+{
+  "paracetamol": {
+    "matched_generic": "Paracetamol (Acetaminophen)",
+    "purpose_or_indications": "Commonly used for temporary relief of mild to moderate pain (such as headache, body ache, or toothache) and reducing fever.",
+    "warnings": [
+      "Contains paracetamol/acetaminophen. Do not take other products containing paracetamol or acetaminophen at the same time unless directed by a doctor.",
+      "High amounts or accidental doubling with other cold/pain medicines can harm the liver.",
+      "People with liver disease or who regularly drink alcohol should consult a doctor before use."
+    ],
+    "interactions_text": "May interact with warfarin (blood thinner) if taken regularly, and risk of liver stress increases when combined with alcohol or other paracetamol-containing products.",
+    "special_populations": "Consult a doctor before use during pregnancy, breastfeeding, or in young children.",
+    "source": "Curated Reference (based on standard Paracetamol / Acetaminophen labeling)"
+  },
+  "acetaminophen": {
+    "alias": "paracetamol"
+  },
+  "ibuprofen": {
+    "matched_generic": "Ibuprofen",
+    "purpose_or_indications": "Nonsteroidal anti-inflammatory drug (NSAID) commonly used to reduce fever and relieve minor aches, pain, or inflammation.",
+    "warnings": [
+      "NSAIDs can irritate the stomach lining or cause stomach bleeding, especially in older adults or people with ulcers.",
+      "Avoid combining with other NSAIDs (such as aspirin, naproxen, or diclofenac) unless advised by a doctor.",
+      "Use caution in people with kidney, heart, or high blood pressure conditions."
+    ],
+    "interactions_text": "May interact with aspirin, warfarin or other blood thinners, ACE inhibitors, diuretics, lithium, and corticosteroids.",
+    "special_populations": "Avoid during late pregnancy unless specifically directed by a doctor; consult a doctor for children or elderly patients.",
+    "source": "Curated Reference (based on standard Ibuprofen NSAID labeling)"
+  },
+  "aspirin": {
+    "matched_generic": "Aspirin (Acetylsalicylic Acid)",
+    "purpose_or_indications": "NSAID used for pain, fever, and inflammation, or in low strengths under medical supervision for heart/vascular protection.",
+    "warnings": [
+      "Increases risk of stomach irritation and bleeding.",
+      "Do not give to children or teenagers recovering from viral illnesses (Reye's syndrome risk) unless directed by a doctor."
+    ],
+    "interactions_text": "May interact with ibuprofen, naproxen, warfarin, clopidogrel, and other blood thinners.",
+    "special_populations": "Consult a doctor during pregnancy, breastfeeding, or if you have bleeding disorders or asthma.",
+    "source": "Curated Reference (based on standard Aspirin labeling)"
+  },
+  "amoxicillin": {
+    "matched_generic": "Amoxicillin",
+    "purpose_or_indications": "Penicillin-type antibiotic used only when prescribed to treat specific bacterial infections (does not treat viral infections like the common cold).",
+    "warnings": [
+      "Do not use if allergic to penicillin or cephalosporin antibiotics.",
+      "Seek immediate medical help for rash, hives, swelling, or trouble breathing.",
+      "Antibiotics should only be taken when prescribed for a bacterial infection."
+    ],
+    "interactions_text": "May interact with warfarin (monitor clotting), methotrexate, and probenecid.",
+    "special_populations": "Discuss kidney function, pregnancy, or breastfeeding with your doctor.",
+    "source": "Curated Reference (based on standard Amoxicillin labeling)"
+  },
+  "metformin": {
+    "matched_generic": "Metformin",
+    "purpose_or_indications": "Prescription medicine commonly used alongside diet and exercise to help manage blood sugar levels in type 2 diabetes.",
+    "warnings": [
+      "May cause mild stomach upset when starting; follow label directions on taking with meals if printed.",
+      "Rarely associated with lactic acidosis—medical supervision is important in kidney, liver, or severe dehydration conditions."
+    ],
+    "interactions_text": "Alcohol, contrast dyes used in imaging scans, and certain diuretics or steroids can affect blood sugar or kidney safety.",
+    "special_populations": "Consult a doctor if elderly, pregnant, or having kidney/liver problems.",
+    "source": "Curated Reference (based on standard Metformin labeling)"
+  },
+  "atorvastatin": {
+    "matched_generic": "Atorvastatin",
+    "purpose_or_indications": "Statin medicine used under medical care to help lower LDL cholesterol and triglycerides and reduce cardiovascular risk.",
+    "warnings": [
+      "Report unexplained muscle pain, tenderness, or weakness to a doctor.",
+      "Large amounts of grapefruit juice may increase medicine levels in the body."
+    ],
+    "interactions_text": "May interact with clarithromycin, certain antifungals, cyclosporine, gemfibrozil, and grapefruit products.",
+    "special_populations": "Not recommended during pregnancy or breastfeeding; liver monitoring may be advised by a doctor.",
+    "source": "Curated Reference (based on standard Atorvastatin labeling)"
+  },
+  "omeprazole": {
+    "matched_generic": "Omeprazole",
+    "purpose_or_indications": "Proton pump inhibitor (PPI) used to reduce excess stomach acid in conditions such as heartburn, acid reflux (GERD), or ulcers.",
+    "warnings": [
+      "Long-term daily use should be reviewed with a doctor.",
+      "Seek medical advice if you have trouble swallowing, persistent vomiting, or unexplained weight loss."
+    ],
+    "interactions_text": "Can reduce the effectiveness of clopidogrel and alter absorption of certain medicines requiring stomach acid (such as ketoconazole or iron supplements).",
+    "special_populations": "Consult a doctor if pregnant, breastfeeding, or having liver disease.",
+    "source": "Curated Reference (based on standard Omeprazole labeling)"
+  },
+  "cetirizine": {
+    "matched_generic": "Cetirizine",
+    "purpose_or_indications": "Antihistamine commonly used to relieve allergy symptoms such as sneezing, runny nose, watery eyes, and itching.",
+    "warnings": [
+      "May cause mild drowsiness in some people; be cautious when driving or operating machinery until you know how it affects you.",
+      "Avoid alcohol and sedating medicines that can add to drowsiness."
+    ],
+    "interactions_text": "Additive drowsiness may occur with alcohol, sedatives, or sleeping medicines.",
+    "special_populations": "Kidney function, pregnancy, and breastfeeding should be discussed with a doctor or pharmacist.",
+    "source": "Curated Reference (based on standard Cetirizine labeling)"
+  },
+  "azithromycin": {
+    "matched_generic": "Azithromycin",
+    "purpose_or_indications": "Macrolide antibiotic prescribed for specific bacterial infections.",
+    "warnings": [
+      "Only take antibiotics when prescribed by a doctor.",
+      "Inform your doctor if you have heart rhythm issues or liver problems."
+    ],
+    "interactions_text": "May interact with warfarin, antacids containing aluminum/magnesium (timing separation), and medicines affecting heart rhythm (QT interval).",
+    "special_populations": "Consult a doctor if pregnant, breastfeeding, or with liver/heart history.",
+    "source": "Curated Reference (based on standard Azithromycin labeling)"
+  },
+  "pantoprazole": {
+    "matched_generic": "Pantoprazole",
+    "purpose_or_indications": "Proton pump inhibitor (PPI) used to reduce stomach acid for acid reflux or stomach ulcers.",
+    "warnings": [
+      "Follow prescribed duration; discuss long-term use with a doctor.",
+      "Consult a doctor if symptoms persist or worsen."
+    ],
+    "interactions_text": "May affect medicines whose absorption depends on stomach acidity, and may interact with methotrexate or warfarin.",
+    "special_populations": "Consult a doctor if pregnant, breastfeeding, or if you have liver impairment.",
+    "source": "Curated Reference (based on standard Pantoprazole labeling)"
+  }
+}

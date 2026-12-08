@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Secrets & local config
+.env
+.streamlit/secrets.toml
+
+# Local databases & runtime files
+*.db
+*.sqlite
+*.sqlite3
+data/cabinet.db
+data/uploads/
+data/tts_cache/
+
+# Testing & logs
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
